@@ -1,0 +1,106 @@
+﻿{
+    "Children": [
+        {
+            "Id": 1,
+            "Name": "Анна Иванова",
+            "Age": 3,
+            "Parents": {
+                "MotherName": "Елена",
+                "FatherName": "Пётр"
+            },
+            "Address": {
+                "City": "Москва",
+                "Street": "Садовая",
+                "HouseNumber": "15"
+            }
+        },
+        {
+            "Id": 2,
+            "Name": "Максим Петров",
+            "Age": 4,
+            "Parents": {
+                "MotherName": "Мария",
+                "FatherName": "Алексей"
+            },
+            "Address": {
+                "City": "Москва",
+                "Street": "Цветочная",
+                "HouseNumber": "7"
+            }
+        },
+        {
+            "Id": 3,
+            "Name": "София Смирнова",
+            "Age": 5,
+            "Parents": {
+                "MotherName": "Анна",
+                "FatherName": "Игорь"
+            },
+            "Address": {
+                "City": "Москва",
+                "Street": "Парковая",
+                "HouseNumber": "3"
+            }
+        },
+        {
+            "Id": 4,
+            "Name": "Даниил Козлов",
+            "Age": 4,
+            "Parents": {
+                "MotherName": "Татьяна",
+                "FatherName": "Дмитрий"
+            },
+            "Address": {
+                "City": "Москва",
+                "Street": "Лесная",
+                "HouseNumber": "12"
+            }
+        }
+    ],
+    "Groups": [
+        {
+            "Id": 1,
+            "Name": "Младшая группа",
+            "ChildCount": 15,
+            "ScheduleInfo": {
+                "TeacherName": "Светлана Михайлова",
+                "RoomNumber": "101"
+            },
+            "Location": {
+                "Building": "А",
+                "Floor": "1",
+                "Wing": "Левое"
+            }
+        },
+        {
+            "Id": 2,
+            "Name": "Средняя группа",
+            "ChildCount": 20,
+            "ScheduleInfo": {
+                "TeacherName": "Ольга Смирнова",
+                "RoomNumber": "102"
+            },
+            "Location": {
+                "Building": "А",
+                "Floor": "2",
+                "Wing": "Правое"
+            }
+        }
+    ],
+    "Teachers": [
+        {
+            "Id": 1,
+            "Name": "Светлана Михайлова",
+            "Age": 35,
+            "Contact": {
+                "Phone": "89163456789",
+                "Email": "svetlana@kindergarten.ru"
+            },
+            "Work": {
+                "Experience": "10 лет",
+                "Education": "Высшее",
+                "Category": "Высшая"
+            }
+        }
+    ]
+}

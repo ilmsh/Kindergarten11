@@ -1,0 +1,93 @@
+﻿<?xml version="1.0"?>
+<DataContainer>
+	<Children>
+		<Child>
+			<Id>1</Id>
+			<Name>Анна Иванова</Name>
+			<Age>3</Age>
+			<Parents>
+				<MotherName>Елена</MotherName>
+				<FatherName>Пётр</FatherName>
+			</Parents>
+			<Address>
+				<City>Москва</City>
+				<Street>Садовая</Street>
+				<HouseNumber>15</HouseNumber>
+			</Address>
+		</Child>
+		<Child>
+			<Id>2</Id>
+			<Name>Максим Петров</Name>
+			<Age>4</Age>
+			<Parents>
+				<MotherName>Мария</MotherName>
+				<FatherName>Алексей</FatherName>
+			</Parents>
+			<Address>
+				<City>Москва</City>
+				<Street>Цветочная</Street>
+				<HouseNumber>7</HouseNumber>
+			</Address>
+		</Child>
+		<Child>
+			<Id>3</Id>
+			<Name>София Смирнова</Name>
+			<Age>5</Age>
+			<Parents>
+				<MotherName>Анна</MotherName>
+				<FatherName>Игорь</FatherName>
+			</Parents>
+			<Address>
+				<City>Москва</City>
+				<Street>Парковая</Street>
+				<HouseNumber>3</HouseNumber>
+			</Address>
+		</Child>
+	</Children>
+	<Groups>
+		<Group>
+			<Id>1</Id>
+			<Name>Младшая группа</Name>
+			<ChildCount>15</ChildCount>
+			<ScheduleInfo>
+				<TeacherName>Светлана Михайлова</TeacherName>
+				<RoomNumber>101</RoomNumber>
+			</ScheduleInfo>
+			<Location>
+				<Building>А</Building>
+				<Floor>1</Floor>
+				<Wing>Левое</Wing>
+			</Location>
+		</Group>
+		<Group>
+			<Id>2</Id>
+			<Name>Средняя группа</Name>
+			<ChildCount>20</ChildCount>
+			<ScheduleInfo>
+				<TeacherName>Ольга Смирнова</TeacherName>
+				<RoomNumber>102</RoomNumber>
+			</ScheduleInfo>
+			<Location>
+				<Building>А</Building>
+				<Floor>2</Floor>
+				<Wing>Правое</Wing>
+			</Location>
+		</Group>
+	</Groups>
+	<Teachers>
+		<Teacher>
+			<Id>1</Id>
+			<Name>Светлана Михайлова</Name>
+			<Age>35</Age>
+			<Contact>
+				<Phone>89163456789</Phone>
+				<Email>svetlana@kindergarten.ru</Email>
+			</Contact>
+			<Work>
+				<Experience>10 лет</Experience>
+				<Education>Высшее</Education>
+				<Category>Высшая</Category>
+			</Work>
+		</Teacher>
+	</Teachers>
+</DataContainer>
